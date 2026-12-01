@@ -1,4 +1,4 @@
-# 1. Create an emptyist
+# 1. Create an empty list
 my_list = []
 
 # 2. Append elements 10, 20, 30, 40
