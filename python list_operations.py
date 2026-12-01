@@ -16,7 +16,7 @@ my_list.extend([50, 60, 70])
 # 5. Remove the last element from my_list
 my_list.pop()
 
-# 6. Sort my_list in ascending order
+# 6. Sort my_list in Ascending order
 my_list.sort()
 
 # 7. Find and print the index of the value 30
